@@ -1,0 +1,51 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 10px;
+    font-family: Arial, sans-serif;
+}
+
+nav {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 15px;
+}
+
+nav a {
+    display: block;
+    width: 90px;
+    padding: 8px;
+    border: 2px solid black;
+    color: blue;
+    text-align: center;
+}
+
+.projetos {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 15px;
+}
+
+.projeto {
+    width: 150px;
+    height: 120px;
+    padding: 5px;
+    border: 2px solid black;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+span {
+    padding: 2px 5px;
+    border: 2px solid black;
+}
+
+.rodape {
+    padding: 10px;
+    border: 2px solid black;
+}
